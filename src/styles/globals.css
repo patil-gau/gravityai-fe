@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #F7F7F9;
+    --foreground: #0F0F12;
+    --primary: #F7F7F9;
+    --primary-foreground: #0F0F12;
+    --border: #E5E7EB;
+    --accent: #F5F0FF;
+    --accent-foreground: #0F0F12;
+    --ring: #6E46FF;
+    --purple-600: #6E46FF;
+    --purple-500: #8A5CFF;
+    --purple-400: #C08CFF;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+}
+
+@layer utilities {
+  .gradient-purple {
+    background: linear-gradient(90deg, #6E46FF, #8A5CFF, #C08CFF);
+  }
+
+  .text-gradient-purple {
+    background: linear-gradient(90deg, #6E46FF, #8A5CFF, #C08CFF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-purple-glow {
+    box-shadow: 0 0 20px rgba(110, 70, 255, 0.3);
+  }
+}
